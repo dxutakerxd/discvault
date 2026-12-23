@@ -12,8 +12,8 @@ GitHub Pages serves the prebuilt website directly from the root of `main`. Keep
 `.nojekyll` so GitHub serves the generated `_next` assets without Jekyll processing.
 No Node.js build or server is required for deployment.
 
-`CNAME` retains the `discvault.us` domain. `download.html` redirects to the latest
-APK on GitHub Releases. Existing FAQ, legal, and reference pages are retained.
+`CNAME` retains the `discvault.us` domain. `download.html` redirects existing
+download links to the DiscVault listing on Google Play.
 
 The landing page includes the interactive 3D cases, app screenshots, the updated
 DV logo, and scroll-controlled screening-room lighting. Its editable source is
