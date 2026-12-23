@@ -15,6 +15,9 @@ body {
 }
 a { color:inherit; text-decoration:none; }
 img { max-width:100%; display:block; }
+.store-badge { display:inline-block; width:202px; max-width:100%; }
+.store-badge img { height:auto; }
+#pricing, #analytics-settings, [id^="step-"] { scroll-margin-top:96px; }
 .wrap { max-width:var(--maxw); margin:0 auto; padding:0 20px; }
 section { padding:72px 0; }
 h1,h2,h3 { line-height:1.15; margin:0; letter-spacing:-0.02em; }
